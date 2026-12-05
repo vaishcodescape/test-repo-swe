@@ -17,4 +17,4 @@ pytest
 
 ## CI
 
-GitHub Actions runs `pytest` on every push and pull request. The test suite currently fails.
+GitHub Actions runs `pytest` on Python 3.10–3.13 and `pip-audit` on every pull request and on pushes to `main`.
