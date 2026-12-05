@@ -1,5 +1,17 @@
 """Percentage discount helpers."""
 
-from discount.pricing import discounted_price
+__version__ = "0.2.0"
 
-__all__ = ["discounted_price"]
+from discount.pricing import (
+    apply_coupons,
+    bulk_discount_percent,
+    cart_total,
+    discounted_price,
+)
+
+__all__ = [
+    "apply_coupons",
+    "bulk_discount_percent",
+    "cart_total",
+    "discounted_price",
+]
